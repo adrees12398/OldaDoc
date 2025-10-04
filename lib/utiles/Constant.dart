@@ -1,0 +1,7 @@
+// lib/constants.dart
+
+class AppConstants {
+
+  static const String videoSdkToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcGlrZXkiOiIzNWJlZmM1OS1hODVmLTQ0YjUtYjM4MC03MDljNDM2YzhmNjAiLCJwZXJtaXNzaW9ucyI6WyJhbGxvd19qb2luIl0sImlhdCI6MTc1OTEyNjU0NSwiZXhwIjoxNzU5NzMxMzQ1fQ.u3C1LZRjMDHgWrCoMhuX0NUbd4tnX69Ah-yrbzkO3QE";
+
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "416128397821",
+    "project_id": "oladoc-c3e11",
+    "storage_bucket": "oladoc-c3e11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:416128397821:android:c895e440d208e569ec6994",
+        "android_client_info": {
+          "package_name": "com.example.oladoc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj_skXDfjcFQjpHudhJFjjAMv7XjfyQJ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
